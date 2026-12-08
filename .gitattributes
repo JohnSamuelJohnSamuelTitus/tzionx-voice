@@ -1,0 +1,12 @@
+# Preserve LF line endings across platforms so fixture and verbatim SHA-256 tests pass on Windows & Unix
+* text=auto eol=lf
+
+*.bat text eol=crlf
+*.ps1 text eol=crlf
+
+*.png binary
+*.jar binary
+*.apk binary
+*.aab binary
+*.jks binary
+*.keystore binary

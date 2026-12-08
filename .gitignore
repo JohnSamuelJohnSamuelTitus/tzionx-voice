@@ -1,0 +1,43 @@
+# Compiled artifacts & Gradle
+*.iml
+.gradle/
+.kotlin/
+/build/
+/app/build/
+/libadb/build/
+/app/pure-tests/build/
+/shellserver/build/
+/shellserver/tests/build/
+/shellserver/lint/build/
+/shellserver/jemrec-capture.jar
+/app/src/main/assets/jemrec-capture.jar
+/captures/
+.externalNativeBuild/
+.cxx/
+
+# Signing & local environment secrets (NEVER COMMIT)
+*.jks
+*.keystore
+keystore.properties
+local.properties
+.env
+.env.*
+
+# Release distribution binaries (attached to GitHub Releases, not tracked in source commits)
+/release/
+*.apk
+*.aab
+
+# IDE, OS & temporary files
+/.idea/
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+
+# Audio / personal test data
+*.ogg
+*.m4a
+*.pcm
+*.wav
+*.dat
